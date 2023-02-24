@@ -6,3 +6,5 @@ udemy_coupon.csv
 __pycache__/
 *.py[cod]
 *$py.class
+config.bat
+node_modules
